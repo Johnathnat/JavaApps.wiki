@@ -40,14 +40,24 @@ a value that is not a valid integer.
 ### Black Box Tests on Add Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| normal | Song name, artist name, number of plays | add song and print list| add song and print list | ok
+| erroneous| null, null, null| error | error and try again| ok
+| erroneous| song name, artist name, two hundred| add song and artist name but error for the number of plays| ok
 
 ### Black Box Tests on Remove Song
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| normal | Song name, artist name, number of plays | add song and print list| add song and print list | ok
+| erroneous| null, null, null| error | error and try again| ok
+| erroneous| song name, artist name, two hundred| add song and artist name but error for the number of plays| ok
 
 ### Black Box Tests on Print Songs
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
+| Normal| print| print list| prints list but has error| error
+| added song| print | print list with added song| prints list| ok
+| removed song| print | print list with removed song | prints list with removed song but has the same error as normal|
+| add and remove song| prints list with added and removed song| prints list| ok
 
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
