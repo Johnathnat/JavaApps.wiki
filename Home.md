@@ -1,4 +1,4 @@
-# CW1 Assessment: Testing by Student Name
+# CW1 Assessment: Testing by Johnathan Barker
 
 ## Introduction
 This wiki page can be copied and used as a template for the testing evidence required for the first CO452 Assessment 2022.
@@ -13,7 +13,7 @@ The application has the following features:
 1. Add a new song to the list of songs
 2. Remove a new song from the list of songs
 3. Print a list of all the songs stored
-4. Print a list of songs over a given number of plays
+
 
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
@@ -30,8 +30,8 @@ a value that is not a valid integer.
 |-------|-------|-----------------|---------------|---------|
 | Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
 | Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok |
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok |
+| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok | Except if there hasn't been a song added then it has an error.
+| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | error | I ran out of time to work out the soloution to sorting the songs
 | Menu Choice | choice = 5 | Quit App | Quit App | ok |
 | Menu Choice | choice = 0 | Error Message | Error Message | and try again |
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
