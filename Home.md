@@ -20,6 +20,10 @@ Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu
 ![Menu Screenshot](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot/Screenshot%202022-11-07%20125552.png)
+## Print List
+![Print List ss](https://github.com/Johnathnat/JavaApps/blob/main/images/Print%20List%20ss.png)
+![Print List ss2](https://github.com/Johnathnat/JavaApps/blob/main/images/Print%20List%20ss%202.png)
+
 
 ## Add song Normal
 ![Add Song Screenshot 1](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20130721.png)
