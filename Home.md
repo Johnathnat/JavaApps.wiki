@@ -18,13 +18,22 @@ The application has the following features:
 ## Testing
 Insert sufficient screen shots to illustrate that all the features work.
 
-### Main Menu and Add Song
+### Main Menu
 ![Menu Screenshot](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot/Screenshot%202022-11-07%20125552.png)
 
+## Add song Normal
 ![Add Song Screenshot 1](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20130721.png)
 ![Add Song Screenshot 2](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20130802.png)
+## Add song Erroneous
+![Add Song error Screenshot 1](https://github.com/Johnathnat/JavaApps/blob/main/images/RS%20error1.png)
+![Add Song error Screenshot 2](https://github.com/Johnathnat/JavaApps/blob/main/images/RS%20error2.png)
 
-
+## Remove song
+![Remove Song ss 1](https://github.com/Johnathnat/JavaApps/blob/main/images/removesong.png)
+![Remove Song ss 2] (https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20131902.png)
+## Remove song Erroneous
+![Remove Song error ss 1](https://github.com/Johnathnat/JavaApps/blob/main/images/REmSOnG%20err1.png)
+![Remove Song error ss 2](https://github.com/Johnathnat/JavaApps/blob/main/images/RS%20error2.png)
 
 
 ### Black Box Tests on Menu Choice
@@ -65,9 +74,9 @@ Insert sufficient screen shots to illustrate that all the features work.
 ## Evaluation
 The student should add five limitations or useful extensions that could be added to the application
 
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Extension: To improve this code I would add comments and clearer names for the classes, methods and objects.
+2. Limitation: A limitation of this program is that it cant add multiple songs.
+3. Extension: a useful extension to the program could be to automatically search the web for the number of play of a song.
+4. Limitation: The program cant search for songs over or under a given amount of plays
+5. Extension: having a more user-friendly interface or output.
 
