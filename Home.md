@@ -19,12 +19,15 @@ The application has the following features:
 Insert sufficient screen shots to illustrate that all the features work.
 
 ### Main Menu and Add Song
-![Menu Screenshot](https://github.com/DerekPeacock/Friday13/blob/main/images/MenuScreenshot.png)
+![Menu Screenshot](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot/Screenshot%202022-11-07%20125552.png)
+
+![Add Song Screenshot 1](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20130721.png)
+![Add Song Screenshot 2](https://github.com/Johnathnat/JavaApps/blob/main/images/Screenshot%202022-11-07%20130802.png)
+
+
+
 
 ### Black Box Tests on Menu Choice
-
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and
-a value that is not a valid integer.
 
 | Test  | Data  | Expected Result | Actual Result | Comment |
 |-------|-------|-----------------|---------------|---------|
