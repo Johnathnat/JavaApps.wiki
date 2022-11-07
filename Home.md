@@ -30,8 +30,8 @@ a value that is not a valid integer.
 |-------|-------|-----------------|---------------|---------|
 | Menu Choice | choice = 1 | Add Song Called | Add Song called | ok |
 | Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok |
-| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok | Except if there hasn't been a song added then it has an error.
-| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | error | I ran out of time to work out the soloution to sorting the songs
+| Menu Choice | choice = 3 | Print All Song Called | Print All called | ok Except if there hasn't been a song added then it has an error. | 
+| Menu Choice | choice = 4 | Print Pops Called | Print Pops called | error I ran out of time to work out the solution to sorting the songs | 
 | Menu Choice | choice = 5 | Quit App | Quit App | ok |
 | Menu Choice | choice = 0 | Error Message | Error Message | and try again |
 | Menu Choice | choice = 6 | Error Message | Error Message | and try again |
